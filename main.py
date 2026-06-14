@@ -1,2 +1,5 @@
-import os
-os.system("python letr4s/load/load.py")
+from telegram_bot import main
+
+
+if __name__ == "__main__":
+    main()
